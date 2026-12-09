@@ -22,3 +22,6 @@ require("config.diagnostics").setup()
 
 -- Load Lazy
 require("config.lazy")
+
+-- Background color
+vim.api.nvim_set_hl(0, "Normal", { bg = "#000000" })
